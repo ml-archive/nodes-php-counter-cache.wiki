@@ -34,4 +34,4 @@ class Post implements CounterCacheable
 
 The `counterCaches` method is where you define the counter caches you wish to implement on your model. To learn how to define your counter-caches, jump to the next page on the Wiki.
 
-Defining your counter caches →
+[Defining your counter caches →](https://github.com/nodes-php/counter-cache/wiki/Defining-your-counter-caches)
