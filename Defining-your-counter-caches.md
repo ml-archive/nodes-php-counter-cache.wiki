@@ -34,6 +34,9 @@ By having a `user` relation, we're now able to create a counter cache between th
 The way you define your relation, is to add it to the `array` inside the `counterCaches` method. The `key` of the array should be the name of the field, you wish to update on the related model.
 
 ```php
+use Nodes\CounterCache\CounterCacheable;
+
+class Post implements CounterCacheable
 {
     /**
      * Post belongs to user
