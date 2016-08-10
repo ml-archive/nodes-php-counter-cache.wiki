@@ -1,11 +1,11 @@
 Implementing counter-caching on your models is quite simple.
 
-First you need implement the `CounterCacheable` interface on your model.
+First you need implement the `CounterCacheable` interface on your model. You need to implement the interface on the model where you wish to execute the CounterCache from. More on this later.
 
 ```php
 use Nodes\CounterCache\CounterCacheable
 
-class Model implements CounterCacheable
+class Post implements CounterCacheable
 {
 
 }
@@ -16,7 +16,7 @@ The interface requires you to implement the `counterCaches` method. The method s
 ```php
 use Nodes\CounterCache\CounterCacheable
 
-class Model implements CounterCacheable
+class Post implements CounterCacheable
 {
     /**
      * Retrieve array of counter caches.
