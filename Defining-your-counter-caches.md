@@ -72,7 +72,7 @@ To learn how and when to execute the counter caches, jump to the next page in th
 
 It's not always sufficient to just use the plain relation. Sometimes you might need add `WHERE` conditions or you might even to update the same named fields in two different relations. No worries, this is how you do it.
 
-#### Updating the "same" field on two different models
+### Updating the "same" field on two different models
 
 Let's use the same example as we have throughout the Wiki. We have a `User` model and a `Post` model. On the `User` model we have a field `posts_count` which we want to update every time a `Post` has been created.
 
@@ -119,9 +119,9 @@ class Post implements CounterCacheable
 }
 ```
 
-#### Adding conditions to your counter caches
+### Adding conditions to your counter caches
 
-You're also able to add additional conditions to your counter caches. You might only want the counter cache to count all `Post` which have been `published`.
+You're also able to add additional conditions to your counter caches. You might only want to update the counter caches for `User` who is confirmed.
 
 Adding conditions is a little bit more complex. To avoid having to update the package every time Laravel make changes to Eloquent or add new smart features, the package is using the `Builder` which is available on the relation, meaning that all the genius methods like `where`, `orWhere`, `whereNull` etc. is available.
 
@@ -221,9 +221,9 @@ In counter cache terms this translates to:
 ]
 ```
 
-Hopefully you get the picture now :simple_smile:
+Hopefully you get the picture now 🙂
 
-#### Using conditions with multiple relations on the same named field
+### Using conditions with multiple relations on the same named field
 
 Just to clarify, you of course also add additional conditions, when you have counter caches with the same named field on multiple relations:
 
