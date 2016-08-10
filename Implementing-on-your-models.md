@@ -1,6 +1,8 @@
 Implementing counter-caching on your models is quite simple.
 
-First you need implement the `CounterCacheable` interface on your model. You need to implement the interface on the model where you wish to execute the CounterCache from. More on this later.
+So let's imagine we have a `User` model and a `Post` model. Everytime we create a new post, we want to update the field `posts_count` on our `User` model. This way, we can easy and quick show how many posts each user has created.
+
+First you need implement the `CounterCacheable` interface on your model. You need to implement the interface on the model where you wish to execute the Counter Cache from - which in our case means - we need to implement it on our `Post` model.
 
 ```php
 use Nodes\CounterCache\CounterCacheable
