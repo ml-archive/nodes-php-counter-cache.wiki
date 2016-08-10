@@ -63,4 +63,4 @@ In our case we want to update the field `posts_count` on the `User` model, which
 
 To learn how and when to execute the counter caches, jump to the next page in this Wiki.
 
-← [Implementing counter caching on your models](https://github.com/nodes-php/counter-cache/wiki/Implementing-counter-caching-on-your-models) | Execute your counter caches →
+[← Implementing counter caching on your models](https://github.com/nodes-php/counter-cache/wiki/Implementing-counter-caching-on-your-models) | Execute your counter caches →
