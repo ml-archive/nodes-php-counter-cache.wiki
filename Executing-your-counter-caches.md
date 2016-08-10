@@ -45,3 +45,5 @@ class Post implements CounterCacheable
     }
 }
 ```
+
+[← Defining your counter caches](https://github.com/nodes-php/counter-cache/wiki/Defining-your-counter-caches)
